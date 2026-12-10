@@ -48,4 +48,4 @@ These results originate from different published studies and are not directly co
 
 Developed as part of the Microelectronics Industry, R&D Methods and Processes course at JUNIA ISEN.
 
-*This is an academic research project, not a peer-reviewed journal publication.*
+*This is an academic research project and not a peer-reviewed journal publication.*
